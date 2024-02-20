@@ -16,3 +16,24 @@ cargo run  # If initiated using crate
 ```
 
 </details>
+
+---
+
+Environment variables are parsed as JSON strings, so quote them appropriately.
+
+For example:
+
+```text
+// quotes are not required
+secure_session=false
+workers=10
+
+// quotes are not required, but preferred
+video_source="/home/hannibal/hosted"
+
+// quotes are mandatory
+authorization='{"hannibal": "s0m3ranDomP@sswOrD"}'
+file_formats='["mp4", "mov", "mkv"]'
+```
+
+> Note that the items in file formats should not have a `.` (dot) in them
