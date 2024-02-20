@@ -21,7 +21,7 @@ cargo run  # If initiated using crate
 
 Environment variables are parsed as JSON strings, so quote them appropriately.
 
-For example:
+**For example**
 
 ```text
 // quotes are not required
