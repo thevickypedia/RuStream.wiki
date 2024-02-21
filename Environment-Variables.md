@@ -1,4 +1,4 @@
-Environment variables can be loaded from a `.env` file. There are custom functions in place to handle validations and parsing.
+Environment variables can be loaded from a `.env` file. There are custom functions in place to parse and validate the values.
 
 > RuStream also supports custom filename/filepath to load the env vars.<br>
 > All environment variables are **case sensitive**.
