@@ -25,4 +25,4 @@ https://docs.rs/sha2/latest/sha2/#usage
 https://docs.rs/base64/latest/base64/#url-safe-alphabet
 
 ### Signature Encryption
-https://docs.rs/fernet/0.2.1/fernet/#example
+https://docs.rs/fernet/latest/fernet/#example
