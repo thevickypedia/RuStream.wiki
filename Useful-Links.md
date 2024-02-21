@@ -13,7 +13,7 @@ https://doc.rust-lang.org/cargo/reference/config.html?highlight=RUSTDOCFLAGS
 ### Env var for docs build
 export RUSTDOCFLAGS="document-private-items no-deps"
 
-### URL Encode
+### URL Safe String
 https://rustjobs.dev/blog/how-to-url-encode-strings-in-rust/
 
 ### SHA Encoding
