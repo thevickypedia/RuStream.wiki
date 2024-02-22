@@ -13,7 +13,7 @@ OpenSSL has been the most notorious out of all dependencies since it relies on t
 brew install openssl@3
 ```
 
-> Step 1 should automatically be available in `/usr/local/bin` and added to the `$PATH`, if not proceed to step 2
+> Step 1 should have automatically made `openssl` be available in `/usr/local/bin` and added to the `$PATH`, if not proceed to step 2
 
 2. Try and force brew to link openssl
 
@@ -21,7 +21,7 @@ brew install openssl@3
 brew link --force openssl
 ```
 
-> At this point running `which openssl` should now show openssl under /usr/local/bin. If it still doesn't solve build errors, proceed to step 3.
+> At this point running `which openssl` should show openssl under /usr/local/bin. If it still doesn't solve build errors, proceed to step 3
 
 3. Set the openssl prefix as env var explicitly
 
@@ -99,3 +99,10 @@ cargo build -j 1
 By default, Cargo uses the number of available CPU cores as the number of jobs. By influencing the parallelization tasks during the compilation process, the resource usage can be kept to a minimum.
 
 > Both of these options can be used in tandem.
+
+#### References
+- https://github.com/rust-lang/cargo/issues/6489
+- https://github.com/rust-lang/rust/issues/84245
+- https://github.com/rust-lang/rust/issues/113612
+- https://github.com/rust-lang/rust/issues/119179
+- https://github.com/rust-lang/rust-analyzer/issues/4692
