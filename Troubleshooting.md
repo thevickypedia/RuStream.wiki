@@ -1,5 +1,5 @@
 > Please note all the steps below apply only for troubleshooting the build process.<br>
-> If you notice any issues during run time or when triggered via executable, please raise an [issue](https://github.com/thevickypedia/RuStream/issues)
+> If you notice any issues during run time or executing the binary, please raise an [issue](https://github.com/thevickypedia/RuStream/issues)
 
 ## OpenSSL
 
