@@ -1,4 +1,4 @@
-RuStream is a video streaming engine that is self-hosted and compatible across various platforms.<br>
+RuStream is a video streaming engine that is self-hosted and cross compatible.<br>
 It is designed to function both as a standalone binary and as an integrated library.
 
 <details>
