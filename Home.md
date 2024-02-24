@@ -1,26 +1,29 @@
-RuStream is a self-hosted streaming engine, that can render videos via authenticated sessions.
-
-RuStream has been built as both a binary and into a library.
+RuStream is designed to function both as a standalone binary and as an integrated library.
 
 <details>
-<summary><strong>Download executable</strong></summary>
+<summary><strong>Download executable binary</strong></summary>
+<br>
 
-###### macOS
+**macOS**
+
 ```shell
 curl -o RuStream-Darwin-x86_64.tar.gz -LH "Accept: application/octet-stream" "https://github.com/thevickypedia/RuStream/releases/latest/download/RuStream-Darwin-x86_64.tar.gz"
 ```
 
-###### Linux
+**Linux**
+
 ```shell
 curl -o RuStream-Linux-x86_64.tar.gz -LH "Accept: application/octet-stream" "https://github.com/thevickypedia/RuStream/releases/latest/download/RuStream-Linux-x86_64.tar.gz"
 ```
 
-###### RaspberryPi
+**RaspberryPi**
+
 ```shell
 curl -o RuStream-RaspberryPi.tar.gz -LH "Accept: application/octet-stream" "https://github.com/thevickypedia/RuStream/releases/latest/download/RuStream-RaspberryPi.tar.gz"
 ```
 
-###### Windows
+**Windows**
+
 ```shell
 curl -o RuStream-Windows-x86_64.zip -LH "Accept: application/octet-stream" "https://github.com/thevickypedia/RuStream/releases/latest/download/RuStream-Windows-x86_64.zip"
 ```
@@ -28,6 +31,7 @@ curl -o RuStream-Windows-x86_64.zip -LH "Accept: application/octet-stream" "http
 
 <details>
 <summary><strong>Import as a library</strong></summary>
+<br>
 
 **Installation**
 
