@@ -1,4 +1,5 @@
-RuStream is designed to function both as a standalone binary and as an integrated library.
+RuStream is a self-hosted, cross platform compatible video streaming engine.<br>
+It is designed to function both as a standalone binary and as an integrated library.
 
 <details>
 <summary><strong>Download executable binary</strong></summary>
@@ -56,5 +57,7 @@ async fn main() {
     }
 }
 ```
+
+> Refer to the [troubleshooting](https://github.com/thevickypedia/RuStream/wiki/Troubleshooting) section of the Wiki if there are errors during the build process.
 
 </details>
