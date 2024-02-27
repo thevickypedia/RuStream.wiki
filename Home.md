@@ -61,3 +61,8 @@ async fn main() {
 > Refer to the [troubleshooting](https://github.com/thevickypedia/RuStream/wiki/Troubleshooting) section of the Wiki if there are errors during the build process.
 
 </details>
+
+### Limitations
+
+RuStream allows a user to hold only ONE active session at any given time.<br>
+Meaning, if a user initiates a duplicate session using the same username, the previous session becomes invalidated.
