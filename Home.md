@@ -1,4 +1,4 @@
-RuStream is a video streaming engine that is self-hosted and cross compatible.<br>
+RuStream is a media streaming engine that is self-hosted and cross compatible.<br>
 It is designed to function both as a standalone binary and as an integrated library.
 
 <details>
@@ -62,7 +62,6 @@ async fn main() {
 
 </details>
 
-### Limitations
 
-RuStream allows a user to hold only ONE active session at any given time.<br>
+RuStream allows users to maintain only one active session at a time.<br>
 Meaning, if a user initiates a duplicate session using the same username, the previous session becomes invalidated.
